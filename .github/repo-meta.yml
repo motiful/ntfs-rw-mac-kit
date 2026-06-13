@@ -1,0 +1,18 @@
+description: >
+  A family-friendly macOS kit for writable NTFS disks using FUSE-T, ntfs-3g,
+  and Mounty. Installs the open-source path, checks status, and provides a
+  fallback read-write mount command.
+topics:
+  - macos
+  - ntfs
+  - ntfs-3g
+  - fuse-t
+  - mounty
+  - filesystem
+  - external-drive
+  - apple-silicon
+  - homebrew
+  - command-line
+  - utility
+  - open-source
+homepage: ""

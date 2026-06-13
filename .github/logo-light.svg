@@ -1,0 +1,9 @@
+<svg width="160" height="160" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">NTFS RW Mac Kit</title>
+  <desc id="desc">A compact disk icon with RW text.</desc>
+  <rect width="160" height="160" rx="32" fill="#F7FAFC"/>
+  <rect x="40" y="28" width="80" height="104" rx="14" fill="#1F2937"/>
+  <rect x="52" y="42" width="56" height="36" rx="6" fill="#94A3B8"/>
+  <circle cx="80" cy="103" r="17" fill="#22C55E"/>
+  <text x="80" y="109" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#0F172A">RW</text>
+</svg>
